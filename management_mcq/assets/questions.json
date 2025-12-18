@@ -1,0 +1,1148 @@
+{
+    "title": "Business Management - 100 MCQs",
+    "total_questions": 100,
+    "units": [
+      {
+        "unit_number": 1,
+        "unit_name": "Overview of Business",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Which type of business involves converting raw materials into finished goods?",
+            "options": {
+              "a": "Service business",
+              "b": "Manufacturing business",
+              "c": "Trading business",
+              "d": "Retail business"
+            },
+            "correct_answer": "b"
+          },
+          {
+            "id": 2,
+            "question": "A restaurant is an example of which type of business?",
+            "options": {
+              "a": "Manufacturing",
+              "b": "Trading",
+              "c": "Service",
+              "d": "Agro industry"
+            },
+            "correct_answer": "c"
+          },
+          {
+            "id": 3,
+            "question": "The textile industry primarily falls under which industrial sector?",
+            "options": {
+              "a": "Process industry",
+              "b": "Chemical industry",
+              "c": "Manufacturing industry",
+              "d": "Service industry"
+            },
+            "correct_answer": "c"
+          },
+          {
+            "id": 4,
+            "question": "Which industry involves continuous production processes like oil refining?",
+            "options": {
+              "a": "Textile industry",
+              "b": "Process industry",
+              "c": "Agro industry",
+              "d": "Trading industry"
+            },
+            "correct_answer": "b"
+          },
+          {
+            "id": 5,
+            "question": "Globalization refers to:",
+            "options": {
+              "a": "Localization of businesses",
+              "b": "Integration of economies across the world",
+              "c": "Government control of trade",
+              "d": "Domestic production only"
+            },
+            "correct_answer": "b"
+          },
+          {
+            "id": 6,
+            "question": "Which is an advantage of globalization for India?",
+            "options": {
+              "a": "Loss of local culture",
+              "b": "Increased foreign investment",
+              "c": "Reduced competition",
+              "d": "Limited market access"
+            },
+            "correct_answer": "b"
+          },
+          {
+            "id": 7,
+            "question": "A disadvantage of globalization for India is:",
+            "options": {
+              "a": "Technology transfer",
+              "b": "Economic growth",
+              "c": "Threat to local industries",
+              "d": "Employment generation"
+            },
+            "correct_answer": "c"
+          },
+          {
+            "id": 8,
+            "question": "IPR stands for:",
+            "options": {
+              "a": "International Property Rights",
+              "b": "Intellectual Property Rights",
+              "c": "Indian Patent Rights",
+              "d": "Industrial Property Rights"
+            },
+            "correct_answer": "b"
+          },
+          {
+            "id": 9,
+            "question": "Which of the following is protected under IPR?",
+            "options": {
+              "a": "Natural resources",
+              "b": "Patents and trademarks",
+              "c": "Government policies",
+              "d": "Public infrastructure"
+            },
+            "correct_answer": "b"
+          },
+          {
+            "id": 10,
+            "question": "The agro industry involves:",
+            "options": {
+              "a": "Chemical production",
+              "b": "Textile manufacturing",
+              "c": "Agriculture-based products",
+              "d": "Mining operations"
+            },
+            "correct_answer": "c"
+          }
+        ]
+      },
+      {
+        "unit_number": 2,
+        "unit_name": "Management Process",
+        "questions": [
+          {
+            "id": 11,
+            "question": "The father of scientific management is:",
+            "options": {
+              "a": "Henry Fayol",
+              "b": "F.W. Taylor",
+              "c": "Peter Drucker",
+              "d": "Max Weber"
+            },
+            "correct_answer": "b"
+          },
+          {
+            "id": 12,
+            "question": "Management is defined as:",
+            "options": {
+              "a": "Only planning",
+              "b": "Getting things done through people",
+              "c": "Only controlling",
+              "d": "Individual work"
+            },
+            "correct_answer": "b"
+          },
+          {
+            "id": 13,
+            "question": "How many levels of management exist in a typical organization?",
+            "options": {
+              "a": "Two",
+              "b": "Three",
+              "c": "Four",
+              "d": "Five"
+            },
+            "correct_answer": "b"
+          },
+          {
+            "id": 14,
+            "question": "Top-level management is responsible for:",
+            "options": {
+              "a": "Day-to-day operations",
+              "b": "Strategic planning and policy making",
+              "c": "Supervision of workers",
+              "d": "Routine tasks"
+            },
+            "correct_answer": "b"
+          },
+          {
+            "id": 15,
+            "question": "Middle-level management acts as a link between:",
+            "options": {
+              "a": "Customers and suppliers",
+              "b": "Top management and lower management",
+              "c": "Government and company",
+              "d": "Shareholders and employees"
+            },
+            "correct_answer": "b"
+          },
+          {
+            "id": 16,
+            "question": "Administration is primarily concerned with:",
+            "options": {
+              "a": "Execution of plans",
+              "b": "Policy formulation",
+              "c": "Worker supervision",
+              "d": "Daily operations"
+            },
+            "correct_answer": "b"
+          },
+          {
+            "id": 17,
+            "question": "Scientific management focuses on:",
+            "options": {
+              "a": "Human relations",
+              "b": "Efficiency and productivity",
+              "c": "Employee welfare only",
+              "d": "Government regulations"
+            },
+            "correct_answer": "b"
+          },
+          {
+            "id": 18,
+            "question": "Henry Fayol gave how many principles of management?",
+            "options": {
+              "a": "10",
+              "b": "12",
+              "c": "14",
+              "d": "16"
+            },
+            "correct_answer": "c"
+          },
+          {
+            "id": 19,
+            "question": "The principle of 'Unity of Command' means:",
+            "options": {
+              "a": "Multiple bosses for one employee",
+              "b": "One employee should receive orders from one superior only",
+              "c": "All employees are equal",
+              "d": "No supervision needed"
+            },
+            "correct_answer": "b"
+          },
+          {
+            "id": 20,
+            "question": "'Division of Work' principle suggests:",
+            "options": {
+              "a": "Everyone does everything",
+              "b": "Specialization increases efficiency",
+              "c": "No task allocation",
+              "d": "Random work distribution"
+            },
+            "correct_answer": "b"
+          },
+          {
+            "id": 21,
+            "question": "Which is NOT a function of management?",
+            "options": {
+              "a": "Planning",
+              "b": "Organizing",
+              "c": "Manufacturing",
+              "d": "Controlling"
+            },
+            "correct_answer": "c"
+          },
+          {
+            "id": 22,
+            "question": "Planning involves:",
+            "options": {
+              "a": "Deciding what to do in advance",
+              "b": "Only past analysis",
+              "c": "Random decisions",
+              "d": "No goal setting"
+            },
+            "correct_answer": "a"
+          },
+          {
+            "id": 23,
+            "question": "Organizing as a management function means:",
+            "options": {
+              "a": "Party planning",
+              "b": "Arranging resources systematically",
+              "c": "Only office cleaning",
+              "d": "Employee termination"
+            },
+            "correct_answer": "b"
+          },
+          {
+            "id": 24,
+            "question": "Directing includes:",
+            "options": {
+              "a": "Leadership and motivation",
+              "b": "Only giving orders",
+              "c": "Financial planning",
+              "d": "Product design"
+            },
+            "correct_answer": "a"
+          },
+          {
+            "id": 25,
+            "question": "Controlling function involves:",
+            "options": {
+              "a": "Comparing actual performance with standards",
+              "b": "Hiring employees",
+              "c": "Product manufacturing",
+              "d": "Marketing only"
+            },
+            "correct_answer": "a"
+          }
+        ]
+      },
+      {
+        "unit_number": 3,
+        "unit_name": "Organizational Management",
+        "questions": [
+          {
+            "id": 26,
+            "question": "Organization is defined as:",
+            "options": {
+              "a": "Random grouping of people",
+              "b": "Systematic arrangement of people and resources",
+              "c": "Only office building",
+              "d": "Government department"
+            },
+            "correct_answer": "b"
+          },
+          {
+            "id": 27,
+            "question": "In a line organization, authority flows:",
+            "options": {
+              "a": "In a circular manner",
+              "b": "From top to bottom in a direct line",
+              "c": "Randomly",
+              "d": "From bottom to top only"
+            },
+            "correct_answer": "b"
+          },
+          {
+            "id": 28,
+            "question": "Line and staff organization includes:",
+            "options": {
+              "a": "Only line managers",
+              "b": "Line managers supported by staff advisors",
+              "c": "Only staff members",
+              "d": "No managers"
+            },
+            "correct_answer": "b"
+          },
+          {
+            "id": 29,
+            "question": "Functional organization is based on:",
+            "options": {
+              "a": "Geographical location",
+              "b": "Specialization of functions",
+              "c": "Product lines",
+              "d": "Customer types"
+            },
+            "correct_answer": "b"
+          },
+          {
+            "id": 30,
+            "question": "Project organization is suitable for:",
+            "options": {
+              "a": "Routine operations",
+              "b": "Temporary projects with specific objectives",
+              "c": "Permanent departments",
+              "d": "Service industries only"
+            },
+            "correct_answer": "b"
+          },
+          {
+            "id": 31,
+            "question": "Departmentation means:",
+            "options": {
+              "a": "Creating departments",
+              "b": "Closing departments",
+              "c": "Merging companies",
+              "d": "Employee training"
+            },
+            "correct_answer": "a"
+          },
+          {
+            "id": 32,
+            "question": "Centralization refers to:",
+            "options": {
+              "a": "Authority dispersed throughout organization",
+              "b": "Authority concentrated at top levels",
+              "c": "No authority structure",
+              "d": "Employee empowerment"
+            },
+            "correct_answer": "b"
+          },
+          {
+            "id": 33,
+            "question": "Decentralization means:",
+            "options": {
+              "a": "Authority concentrated at top",
+              "b": "Authority delegated to lower levels",
+              "c": "No organization structure",
+              "d": "Centralized control"
+            },
+            "correct_answer": "b"
+          },
+          {
+            "id": 34,
+            "question": "Authority is:",
+            "options": {
+              "a": "Right to give orders and expect obedience",
+              "b": "Obligation to perform",
+              "c": "Employee skill",
+              "d": "Product quality"
+            },
+            "correct_answer": "a"
+          },
+          {
+            "id": 35,
+            "question": "Responsibility is:",
+            "options": {
+              "a": "Right to command",
+              "b": "Obligation to perform assigned duties",
+              "c": "Financial asset",
+              "d": "Marketing strategy"
+            },
+            "correct_answer": "b"
+          },
+          {
+            "id": 36,
+            "question": "Span of control refers to:",
+            "options": {
+              "a": "Quality control",
+              "b": "Number of subordinates supervised by a manager",
+              "c": "Production control",
+              "d": "Inventory control"
+            },
+            "correct_answer": "b"
+          },
+          {
+            "id": 37,
+            "question": "A wide span of control means:",
+            "options": {
+              "a": "Few subordinates per manager",
+              "b": "Many subordinates per manager",
+              "c": "No subordinates",
+              "d": "Equal distribution"
+            },
+            "correct_answer": "b"
+          },
+          {
+            "id": 38,
+            "question": "Sole proprietorship is owned by:",
+            "options": {
+              "a": "Two persons",
+              "b": "Multiple shareholders",
+              "c": "One person",
+              "d": "Government"
+            },
+            "correct_answer": "c"
+          },
+          {
+            "id": 39,
+            "question": "A partnership consists of minimum how many partners?",
+            "options": {
+              "a": "One",
+              "b": "Two",
+              "c": "Three",
+              "d": "Five"
+            },
+            "correct_answer": "b"
+          },
+          {
+            "id": 40,
+            "question": "Joint stock company has:",
+            "options": {
+              "a": "Limited liability",
+              "b": "Unlimited liability",
+              "c": "No legal entity",
+              "d": "Single owner"
+            },
+            "correct_answer": "a"
+          },
+          {
+            "id": 41,
+            "question": "A cooperative society is formed for:",
+            "options": {
+              "a": "Profit maximization only",
+              "b": "Mutual benefit of members",
+              "c": "Government control",
+              "d": "Foreign investment"
+            },
+            "correct_answer": "b"
+          },
+          {
+            "id": 42,
+            "question": "Public sector enterprises are owned by:",
+            "options": {
+              "a": "Private individuals",
+              "b": "Government",
+              "c": "Foreign companies",
+              "d": "Partnerships"
+            },
+            "correct_answer": "b"
+          }
+        ]
+      },
+      {
+        "unit_number": 4,
+        "unit_name": "Human Resource Management",
+        "questions": [
+          {
+            "id": 43,
+            "question": "Personnel management is concerned with:",
+            "options": {
+              "a": "Only hiring",
+              "b": "Management of human resources",
+              "c": "Financial planning",
+              "d": "Product design"
+            },
+            "correct_answer": "b"
+          },
+          {
+            "id": 44,
+            "question": "Staffing involves:",
+            "options": {
+              "a": "Recruiting and selecting employees",
+              "b": "Only training",
+              "c": "Only termination",
+              "d": "Financial accounting"
+            },
+            "correct_answer": "a"
+          },
+          {
+            "id": 45,
+            "question": "HR planning is:",
+            "options": {
+              "a": "Random hiring",
+              "b": "Forecasting and planning for human resource needs",
+              "c": "Only salary planning",
+              "d": "Office planning"
+            },
+            "correct_answer": "b"
+          },
+          {
+            "id": 46,
+            "question": "Leadership is:",
+            "options": {
+              "a": "Dictatorship",
+              "b": "Ability to influence and guide others",
+              "c": "Only giving orders",
+              "d": "Financial management"
+            },
+            "correct_answer": "b"
+          },
+          {
+            "id": 47,
+            "question": "Maslow's theory identifies how many levels of needs?",
+            "options": {
+              "a": "Three",
+              "b": "Four",
+              "c": "Five",
+              "d": "Six"
+            },
+            "correct_answer": "c"
+          },
+          {
+            "id": 48,
+            "question": "According to Maslow, the most basic need is:",
+            "options": {
+              "a": "Self-actualization",
+              "b": "Safety needs",
+              "c": "Physiological needs",
+              "d": "Social needs"
+            },
+            "correct_answer": "c"
+          },
+          {
+            "id": 49,
+            "question": "The highest level in Maslow's hierarchy is:",
+            "options": {
+              "a": "Physiological needs",
+              "b": "Safety needs",
+              "c": "Esteem needs",
+              "d": "Self-actualization"
+            },
+            "correct_answer": "d"
+          },
+          {
+            "id": 50,
+            "question": "Motivation means:",
+            "options": {
+              "a": "Punishment",
+              "b": "Inspiring people to work enthusiastically",
+              "c": "Termination",
+              "d": "Demotion"
+            },
+            "correct_answer": "b"
+          },
+          {
+            "id": 51,
+            "question": "Safety management aims to:",
+            "options": {
+              "a": "Increase accidents",
+              "b": "Prevent accidents and ensure worker safety",
+              "c": "Reduce wages",
+              "d": "Increase working hours"
+            },
+            "correct_answer": "b"
+          },
+          {
+            "id": 52,
+            "question": "Common causes of accidents include:",
+            "options": {
+              "a": "Proper training",
+              "b": "Unsafe conditions and human errors",
+              "c": "Safety equipment",
+              "d": "Good supervision"
+            },
+            "correct_answer": "b"
+          },
+          {
+            "id": 53,
+            "question": "Factory Act primarily deals with:",
+            "options": {
+              "a": "Marketing",
+              "b": "Working conditions and welfare of workers",
+              "c": "Taxation",
+              "d": "Imports"
+            },
+            "correct_answer": "b"
+          },
+          {
+            "id": 54,
+            "question": "ESI Act stands for:",
+            "options": {
+              "a": "Employee State Insurance Act",
+              "b": "Employee Salary Insurance Act",
+              "c": "Economic State Insurance Act",
+              "d": "Export State Insurance Act"
+            },
+            "correct_answer": "a"
+          },
+          {
+            "id": 55,
+            "question": "Workmen Compensation Act provides:",
+            "options": {
+              "a": "Bonuses",
+              "b": "Compensation for work-related injuries",
+              "c": "Promotions",
+              "d": "Leave benefits"
+            },
+            "correct_answer": "b"
+          },
+          {
+            "id": 56,
+            "question": "Industrial Dispute Act deals with:",
+            "options": {
+              "a": "Customer complaints",
+              "b": "Resolution of disputes between employers and employees",
+              "c": "Product quality",
+              "d": "Export regulations"
+            },
+            "correct_answer": "b"
+          }
+        ]
+      },
+      {
+        "unit_number": 5,
+        "unit_name": "Financial Management",
+        "questions": [
+          {
+            "id": 57,
+            "question": "The main objective of financial management is:",
+            "options": {
+              "a": "Profit maximization and wealth maximization",
+              "b": "Employee welfare only",
+              "c": "Product development",
+              "d": "Marketing"
+            },
+            "correct_answer": "a"
+          },
+          {
+            "id": 58,
+            "question": "Functions of financial management include:",
+            "options": {
+              "a": "Procurement and utilization of funds",
+              "b": "Only accounting",
+              "c": "Only taxation",
+              "d": "Product manufacturing"
+            },
+            "correct_answer": "a"
+          },
+          {
+            "id": 59,
+            "question": "Fixed capital is used for:",
+            "options": {
+              "a": "Day-to-day expenses",
+              "b": "Long-term assets like machinery",
+              "c": "Paying salaries",
+              "d": "Marketing only"
+            },
+            "correct_answer": "b"
+          },
+          {
+            "id": 60,
+            "question": "Working capital is required for:",
+            "options": {
+              "a": "Purchasing land",
+              "b": "Daily operational expenses",
+              "c": "Building construction",
+              "d": "Machinery purchase"
+            },
+            "correct_answer": "b"
+          },
+          {
+            "id": 61,
+            "question": "Equity capital represents:",
+            "options": {
+              "a": "Loan from banks",
+              "b": "Owner's investment in business",
+              "c": "Government grants",
+              "d": "Customer deposits"
+            },
+            "correct_answer": "b"
+          },
+          {
+            "id": 62,
+            "question": "Debt capital includes:",
+            "options": {
+              "a": "Share capital",
+              "b": "Borrowed funds from banks and debentures",
+              "c": "Retained earnings",
+              "d": "Reserves"
+            },
+            "correct_answer": "b"
+          },
+          {
+            "id": 63,
+            "question": "A budget is:",
+            "options": {
+              "a": "Financial statement of past",
+              "b": "Financial plan for future period",
+              "c": "Balance sheet",
+              "d": "Income statement"
+            },
+            "correct_answer": "b"
+          },
+          {
+            "id": 64,
+            "question": "Production budget estimates:",
+            "options": {
+              "a": "Sales targets",
+              "b": "Quantity to be produced",
+              "c": "Cash flows",
+              "d": "Marketing expenses"
+            },
+            "correct_answer": "b"
+          },
+          {
+            "id": 65,
+            "question": "Labour budget deals with:",
+            "options": {
+              "a": "Machine costs",
+              "b": "Labour requirements and costs",
+              "c": "Material costs",
+              "d": "Overhead expenses"
+            },
+            "correct_answer": "b"
+          },
+          {
+            "id": 66,
+            "question": "Variance report shows:",
+            "options": {
+              "a": "Product variety",
+              "b": "Difference between actual and budgeted figures",
+              "c": "Employee details",
+              "d": "Customer list"
+            },
+            "correct_answer": "b"
+          },
+          {
+            "id": 67,
+            "question": "Profit and Loss Account shows:",
+            "options": {
+              "a": "Assets and liabilities",
+              "b": "Revenue and expenses for a period",
+              "c": "Cash position",
+              "d": "Owner's equity"
+            },
+            "correct_answer": "b"
+          },
+          {
+            "id": 68,
+            "question": "Balance Sheet presents:",
+            "options": {
+              "a": "Income and expenses",
+              "b": "Financial position on a particular date",
+              "c": "Cash flows",
+              "d": "Budget estimates"
+            },
+            "correct_answer": "b"
+          },
+          {
+            "id": 69,
+            "question": "Direct tax is imposed on:",
+            "options": {
+              "a": "Goods and services",
+              "b": "Income and wealth",
+              "c": "Imports only",
+              "d": "Exports only"
+            },
+            "correct_answer": "b"
+          },
+          {
+            "id": 70,
+            "question": "Income tax is an example of:",
+            "options": {
+              "a": "Indirect tax",
+              "b": "Direct tax",
+              "c": "Export duty",
+              "d": "Customs duty"
+            },
+            "correct_answer": "b"
+          },
+          {
+            "id": 71,
+            "question": "Indirect tax is imposed on:",
+            "options": {
+              "a": "Income",
+              "b": "Goods and services",
+              "c": "Wealth",
+              "d": "Savings"
+            },
+            "correct_answer": "b"
+          },
+          {
+            "id": 72,
+            "question": "GST stands for:",
+            "options": {
+              "a": "General Sales Tax",
+              "b": "Goods and Services Tax",
+              "c": "Government Service Tax",
+              "d": "Global Sales Tax"
+            },
+            "correct_answer": "b"
+          }
+        ]
+      },
+      {
+        "unit_number": 6,
+        "unit_name": "Materials Management",
+        "questions": [
+          {
+            "id": 73,
+            "question": "Inventory management deals with:",
+            "options": {
+              "a": "Employee management",
+              "b": "Stock management and control",
+              "c": "Financial planning",
+              "d": "Marketing strategies"
+            },
+            "correct_answer": "b"
+          },
+          {
+            "id": 74,
+            "question": "The objective of inventory management is:",
+            "options": {
+              "a": "Maximum stock always",
+              "b": "Optimum stock level",
+              "c": "Zero stock",
+              "d": "Random stock"
+            },
+            "correct_answer": "b"
+          },
+          {
+            "id": 75,
+            "question": "ABC analysis classifies inventory based on:",
+            "options": {
+              "a": "Alphabetical order",
+              "b": "Value and importance",
+              "c": "Color",
+              "d": "Size"
+            },
+            "correct_answer": "b"
+          },
+          {
+            "id": 76,
+            "question": "In ABC analysis, 'A' category items are:",
+            "options": {
+              "a": "Low value, many items",
+              "b": "High value, few items",
+              "c": "Medium value",
+              "d": "Zero value"
+            },
+            "correct_answer": "b"
+          },
+          {
+            "id": 77,
+            "question": "'C' category items in ABC analysis are:",
+            "options": {
+              "a": "High value items",
+              "b": "Low value items with many items",
+              "c": "Medium value",
+              "d": "Critical items"
+            },
+            "correct_answer": "b"
+          },
+          {
+            "id": 78,
+            "question": "EOQ stands for:",
+            "options": {
+              "a": "Economic Order Quantity",
+              "b": "Equal Order Quantity",
+              "c": "Effective Order Quality",
+              "d": "Efficient Order Quotation"
+            },
+            "correct_answer": "a"
+          },
+          {
+            "id": 79,
+            "question": "EOQ helps determine:",
+            "options": {
+              "a": "Selling price",
+              "b": "Optimal order quantity",
+              "c": "Production capacity",
+              "d": "Employee salary"
+            },
+            "correct_answer": "b"
+          },
+          {
+            "id": 80,
+            "question": "The main objective of purchasing is:",
+            "options": {
+              "a": "Spending maximum money",
+              "b": "Procuring right quality at right price and time",
+              "c": "Random buying",
+              "d": "No planning"
+            },
+            "correct_answer": "b"
+          },
+          {
+            "id": 81,
+            "question": "Functions of purchase department include:",
+            "options": {
+              "a": "Manufacturing products",
+              "b": "Vendor selection and price negotiation",
+              "c": "Customer service",
+              "d": "Marketing"
+            },
+            "correct_answer": "b"
+          },
+          {
+            "id": 82,
+            "question": "The purchasing process starts with:",
+            "options": {
+              "a": "Payment",
+              "b": "Identifying need and requisition",
+              "c": "Receiving goods",
+              "d": "Storage"
+            },
+            "correct_answer": "b"
+          },
+          {
+            "id": 83,
+            "question": "JIT stands for:",
+            "options": {
+              "a": "Just In Time",
+              "b": "Joint In Trade",
+              "c": "Jump In Time",
+              "d": "Join In Transport"
+            },
+            "correct_answer": "a"
+          },
+          {
+            "id": 84,
+            "question": "JIT technique aims at:",
+            "options": {
+              "a": "Maximum inventory",
+              "b": "Zero or minimum inventory",
+              "c": "Random inventory",
+              "d": "No inventory control"
+            },
+            "correct_answer": "b"
+          },
+          {
+            "id": 85,
+            "question": "SAP is:",
+            "options": {
+              "a": "Sales And Purchase",
+              "b": "Systems Applications and Products",
+              "c": "Service And Production",
+              "d": "Safety And Precaution"
+            },
+            "correct_answer": "b"
+          },
+          {
+            "id": 86,
+            "question": "ERP stands for:",
+            "options": {
+              "a": "Economic Resource Planning",
+              "b": "Enterprise Resource Planning",
+              "c": "Effective Resource Production",
+              "d": "Equal Resource Process"
+            },
+            "correct_answer": "b"
+          },
+          {
+            "id": 87,
+            "question": "ERP system helps in:",
+            "options": {
+              "a": "Only accounting",
+              "b": "Integrating all business processes",
+              "c": "Only inventory",
+              "d": "Only HR"
+            },
+            "correct_answer": "b"
+          }
+        ]
+      },
+      {
+        "unit_number": 7,
+        "unit_name": "Project Management",
+        "questions": [
+          {
+            "id": 88,
+            "question": "Project management involves:",
+            "options": {
+              "a": "Routine operations",
+              "b": "Planning and managing temporary projects",
+              "c": "Daily maintenance",
+              "d": "Permanent activities"
+            },
+            "correct_answer": "b"
+          },
+          {
+            "id": 89,
+            "question": "A project is characterized by:",
+            "options": {
+              "a": "Repetitive activities",
+              "b": "Specific objectives with start and end dates",
+              "c": "Ongoing operations",
+              "d": "No defined goals"
+            },
+            "correct_answer": "b"
+          },
+          {
+            "id": 90,
+            "question": "CPM stands for:",
+            "options": {
+              "a": "Cost Per Material",
+              "b": "Critical Path Method",
+              "c": "Central Project Management",
+              "d": "Common Planning Method"
+            },
+            "correct_answer": "b"
+          },
+          {
+            "id": 91,
+            "question": "PERT stands for:",
+            "options": {
+              "a": "Program Evaluation and Review Technique",
+              "b": "Project Estimation and Review Technique",
+              "c": "Production Evaluation and Resource Technique",
+              "d": "Planning Effective Resource Technique"
+            },
+            "correct_answer": "a"
+          },
+          {
+            "id": 92,
+            "question": "Critical path in CPM is:",
+            "options": {
+              "a": "Shortest path",
+              "b": "Longest path determining project duration",
+              "c": "Random path",
+              "d": "Alternative path"
+            },
+            "correct_answer": "b"
+          },
+          {
+            "id": 93,
+            "question": "PERT is used for:",
+            "options": {
+              "a": "Cost control only",
+              "b": "Time management in projects",
+              "c": "Quality control",
+              "d": "Marketing"
+            },
+            "correct_answer": "b"
+          },
+          {
+            "id": 94,
+            "question": "Break-even point is where:",
+            "options": {
+              "a": "Profit is maximum",
+              "b": "Total revenue equals total cost",
+              "c": "Loss is maximum",
+              "d": "Sales are zero"
+            },
+            "correct_answer": "b"
+          },
+          {
+            "id": 95,
+            "question": "At break-even point, profit is:",
+            "options": {
+              "a": "Maximum",
+              "b": "Zero",
+              "c": "Negative",
+              "d": "Infinite"
+            },
+            "correct_answer": "b"
+          },
+          {
+            "id": 96,
+            "question": "Break-even analysis helps in:",
+            "options": {
+              "a": "Employee selection",
+              "b": "Understanding cost-volume-profit relationship",
+              "c": "Product design",
+              "d": "Market research"
+            },
+            "correct_answer": "b"
+          },
+          {
+            "id": 97,
+            "question": "Fixed costs remain:",
+            "options": {
+              "a": "Variable with output",
+              "b": "Constant regardless of output level",
+              "c": "Zero always",
+              "d": "Infinite"
+            },
+            "correct_answer": "b"
+          },
+          {
+            "id": 98,
+            "question": "Variable costs:",
+            "options": {
+              "a": "Remain constant",
+              "b": "Change with production level",
+              "c": "Are always zero",
+              "d": "Never change"
+            },
+            "correct_answer": "b"
+          },
+          {
+            "id": 99,
+            "question": "Contribution in break-even analysis is:",
+            "options": {
+              "a": "Selling price minus variable cost",
+              "b": "Total revenue",
+              "c": "Fixed cost",
+              "d": "Total cost"
+            },
+            "correct_answer": "a"
+          },
+          {
+            "id": 100,
+            "question": "Project management is most suitable for:",
+            "options": {
+              "a": "Routine manufacturing",
+              "b": "Unique, one-time activities",
+              "c": "Daily operations",
+              "d": "Permanent services"
+            },
+            "correct_answer": "b"
+          }
+        ]
+      }
+    ]
+  }
